@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Playwrite+DK+Loopet:wght@100..400&family=Playwrite+MX+Guides&display=swap" rel="stylesheet">
+    <title>Products</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="image/logo.png" alt="logo">
+            <h2><a href="index.html">Shopping</a></h2>
+        </div>
+        <div class="link-1">
+            <a href="login.html">log in</a>
+            <a href="register.html">sign up</a>
+        </div>
+        <div class="link-2">
+            <div>
+             <a href="favourite.html"><i class="fas fa-heart"></i></a>
+            </div>
+            <div>
+                <i class="fas fa-user"></i>
+                <span id="fname"></span>
+            </div>
+            <i class="fas fa-shopping-cart cart">
+                <span id="counter"></span>
+            </i>
+            <div class="viewlist" >
+                <div id="viewlist" ></div>
+                <div class="totalprice"></div>
+                <a href="product.html">view All products</a>
+            </div>
+            <a id="logout" href="#">logout</a>
+        </div>
+    </nav>
+
+    <div id="empty-cart">
+        <div class="empty-info">
+         <h2>Your cart is empty!</h2>
+         <p>You don’t have any items in your cart yet. Browse our homepage and discover products you’ll love.</p>
+         <a href="index.html" class="shop-btn">Shop Now</a>
+        </div>
+        <div class="icon-card">
+            <i class="fas fa-shopping-cart">
+             <span class="zero">0</span>
+            </i>
+        </div>
+    </div>
+
+    <div id="item-card">
+        <div class="dilverybox">
+            <h2>How would you like to get your order?</h2>
+            <p>Your choice will apply to all items in your card.</p>
+            <button class="dilvery-btn" id="dilvery-btn" >
+                <i class="fas fa-truck"></i>
+                Dilevry
+            </button>
+            <button class="dilvery-btn" id="pikup" >
+                <i class="fas fa-store"></i>
+                Pikup
+            </button>
+            <div id="Shippingform">
+              <label>Your address :</label>
+              <textarea id="address" cols="3" rows="2" placeholder="Enter your address :"></textarea>
+              <label>How many kilometers is your house from here?</label>
+              <div>
+                <input type="number" placeholder="10 km" id="km">
+                <span>Km</span>
+              </div>
+              <p>Cost per kilometre : 0.07 $</p>
+            </div>
+            <div id="pickup-list">
+               <p>Lorem ipsum dolor sit amet.</p>
+               <p>phone : <span>000.000.000</span></p>
+            </div>
+        </div>
+        <div class="parent">
+            <div class="productCart"></div>
+            <div class="bill">
+                <h2>Detailse Bill</h2>
+                <p >Count of products : <span id="countproducts"></span></p>
+                <p>Price : <span id="billprice"></span></p>
+                <p>Discount : <span id="Discount"></span></p>
+                <p>Shipping Cost : <span id="Shipping"></span></p><hr>
+                <p>Total : <span id="billtotal"></span></p>
+                <div class="payment-methods">
+                    <h3>Available Payment Methods</h3>
+                    <div class="payment-icons">
+                      <img src="image/visa.png" alt="">
+                      <img src="image/paypal.png" alt="">
+                    </div>
+                  </div>
+            </div>
+        </div> 
+    </div>
+    
+    
+        
+       
+        
+   
+
+
+
+
+    <script src="js/product.js"></script>
+</body>
+</html>

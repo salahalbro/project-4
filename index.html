@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Playwrite+DK+Loopet:wght@100..400&family=Playwrite+MX+Guides&display=swap" rel="stylesheet">
+    <title>Home</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="image/logo.png" alt="logo">
+            <h2><a href="index.html">Shopping</a></h2>
+        </div>
+        <div class="link-1">
+            <a href="login.html" class="login">log in</a>
+            <a href="register.html" class="signin">sign up</a>
+        </div>
+        <div class="link-2">
+            <div>
+             <a href="favourite.html"><i class="fas fa-heart"></i></a>
+            </div>
+            <div>
+                <i class="fas fa-user"></i>
+                <span id="fname"></span>
+            </div>
+            <i class="fas fa-shopping-cart cart">
+                <span id="counter"></span>
+            </i>
+            <div class="viewlist" >
+                <div id="viewlist" ></div>
+                <div class="totalprice"></div>
+                <a href="product.html">view All products</a>
+            </div>
+            <a id="logout" href="#">logout</a>
+        </div>
+    </nav>
+    <!-- //////////////////////////////////////////////////////////// -->
+   <div class="filter-box">
+    <select id="searchtype">
+        <option value="title">Search by product name</option>
+        <option value="category">Search by category</option>
+    </select>
+    <div>
+        <input type="search" placeholder="Search..." id="searchinput">
+        <i class="fas fa-search"></i>
+    </div>
+   </div>
+   <!-- //////////////////////////////////////////////////////////////// -->
+    <div class="container">
+    </div>
+
+ 
+    <script src="js/index.js"></script>
+</body>
+</html>
